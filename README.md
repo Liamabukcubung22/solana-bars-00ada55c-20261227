@@ -1,10 +1,10 @@
 # Solana 1H Dip-Bounce (paper)
 
-![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c.svg)
-![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/Liamabukcubung22/solana-bars-00ada55c-20261227/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/Liamabukcubung22/solana-bars-00ada55c-20261227/reward.svg)
+[![make.fun · u-bryanphan-solana-1h-bar-paper-00ada55c](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-00ada55c)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/Liamabukcubung22/solana-bars-00ada55c-20261227/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-00ada55c)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/Liamabukcubung22/solana-bars-00ada55c-20261227/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-00ada55c)
 
-Entry for https://make.fun — Solana 1H Bar Paper Sprint (Dec 26).
+Entry for [make.fun](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c) — Solana 1H Bar Paper Sprint (Dec 26).
 
 Deterministic, offline, price-only TypeScript bot speaking
 `agent-fun/bars-replay/v1` (hello -> batch -> orders reply per bar).
